@@ -61,3 +61,5 @@ Thumbs.db
 /ems-frontend/.env.*
 !/ems-frontend/.env.example
 /ems-frontend/*.log
+
+
