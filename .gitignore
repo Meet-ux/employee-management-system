@@ -53,3 +53,11 @@ Thumbs.db
 *.log
 *.tmp
 *.swp
+
+# React / Vite
+/ems-frontend/node_modules/
+/ems-frontend/dist/
+/ems-frontend/.env
+/ems-frontend/.env.*
+!/ems-frontend/.env.example
+/ems-frontend/*.log
