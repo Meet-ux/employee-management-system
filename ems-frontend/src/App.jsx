@@ -6,6 +6,7 @@ import './App.css'
 import ListEmployeeComponent from './component/ListEmployeeComponent'
 import HeaderComponent from './component/HeaderComponent'
 import FooterComponent from './component/FooterComponent'
+import { BrowserRouter, Routes , Route } from 'react-router-dom'
 
 
 function App() {
@@ -13,9 +14,15 @@ function App() {
 
   return (
     <>
-    <HeaderComponent/>
-    <ListEmployeeComponent/>
-    <FooterComponent/>
+    <BrowserRouter>
+        <HeaderComponent/>
+        <Routes>
+            {/* http://localhost:3000/employees */}
+            <Route path='/employees' element = {<ListEmployeeComponent/>} ></Route>
+        </Routes>
+        <FooterComponent/>
+    </BrowserRouter>
+    
     </>
   )
 }
