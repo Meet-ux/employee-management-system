@@ -4,6 +4,8 @@ import { useState } from 'react'
 // import viteLogo from './assets/vite.svg'
 import './App.css'
 import ListEmployeeComponent from './component/ListEmployeeComponent'
+import HeaderComponent from './component/HeaderComponent'
+import FooterComponent from './component/FooterComponent'
 
 
 function App() {
@@ -11,7 +13,9 @@ function App() {
 
   return (
     <>
-      <ListEmployeeComponent/>
+    <HeaderComponent/>
+    <ListEmployeeComponent/>
+    <FooterComponent/>
     </>
   )
 }

@@ -1,36 +1,23 @@
-import React from 'react'
+import React,{useEffect, useState} from 'react'
+import { listEmployees } from '../services/EmployeeService';
 
 const ListEmployeeComponent = () => {
 
-    const dummyData  = [
-        {
-        "id":1,
-        "firstName":"Black",
-        "lastName":"Panther",
-        "email":"blackpanther@wakandaking.com"
-        },
+    const [employee ,setEmployee] = useState([]); 
 
-        {
-        "id":2,
-        "firstName":"Doctor",
-        "lastName":"Banner",
-        "email":"doctorbanner@starkindustires.com"
-        },
-        {
-        "id":3,
-        "firstName":"Star",
-        "lastName":"lord",
-        "email":"starlord@gog.com"
-        }
-    ] 
-
-     
-
+    useEffect(()=>{
+        listEmployees().then((response)=>{
+            setEmployee(response.data);
+        }).catch(error=> {
+            console.error(error);
+        })
+    },[])
+ 
   return (
     <div className='container'>
        <h2 className='text-center'>List of Employees</h2>
 
-        <table className='table table-striped table-bordered'>
+        <table className='table table-striped table-bordered'> 
             <thead>
                 <tr>
                 <th>Employee ID</th>
@@ -42,7 +29,7 @@ const ListEmployeeComponent = () => {
 
             <tbody>
                 {
-                    dummyData.map(employee=>
+                    employee.map(employee=>
                         <tr key={employee.id}>
                             <td>{employee.id}</td>
                             <td>{employee.firstName}</td>
