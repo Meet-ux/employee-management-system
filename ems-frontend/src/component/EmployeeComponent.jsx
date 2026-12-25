@@ -118,7 +118,6 @@ const EmployeeComponent = () => {
                                 onChange={(e)=>setEmail(e.target.value)}
                                 >
                                 </input>
-                                
                                 {errors.email && <div className='invalid-feedback'>{errors.email}</div>}
                             </div>
 
