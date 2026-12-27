@@ -123,11 +123,9 @@ const EmployeeComponent = () => {
 
                             <button className='btn btn-success' onClick={saveEmployee}>Submit</button>
                     </form> 
-
                 </div>
                   
             </div>
-
         </div>
 
     </div>
