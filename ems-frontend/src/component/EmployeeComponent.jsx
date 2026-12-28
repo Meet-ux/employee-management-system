@@ -38,6 +38,8 @@ const EmployeeComponent = () => {
         let valid = true;
         const errorsCopy = {...errors}
 
+        
+
         if(firstName.trim()){
             errorsCopy.firstName="";
         }
